@@ -256,7 +256,7 @@ title-hover:hover {
 
 .tabs input + label {
   margin: 8px -8px;
-  width: 18vw;
+  width: 14vw;
   transition: all 0.3s;
   text-align: center;
   border: none;
@@ -453,6 +453,16 @@ label.tab.tab-faq {
   h2.tab-title.tab-policy {height: 32pt; font-size: 18px;}
 }
 
+/* Desktop styles */
+@media (min-width: 769px) {
+.container .card {max-width: 80vw; height: auto;}
+.content .paragraf {width: 70vw;}
+}
 
-
+/* High-resolution display styles */
+@media (-webkit-min-device-pixel-ratio: 2),
+(min-resolution: 192dpi) {
+.container .card {max-width: 80vw; height: auto;}
+.content .paragraf {width: 60vw;}
+}
 
