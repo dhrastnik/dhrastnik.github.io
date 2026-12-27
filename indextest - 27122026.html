@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Alarm </title>
+    <style>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&family=Oswald:wght@200;300;400;500;600;700&family=Roboto+Condensed:wght@300;400;700&family=Roboto:wght@100;300;400;500;700;900&family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&family=Spectral:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://use.typekit.net/ovt6ynt.css">
+    </style>
+
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@0;1&family=Playfair+Display+SC:wght@900&family=Playfair+Display:ital,wght@0,800;1,800&family=Manrope:wght@800&display=swap" rel="stylesheet"><link rel="stylesheet" href="./style.css">
+
+ </head>
+    
+<body>
+<div class = "wrapper pre">
+  
+</div>
+<div class="wrapper">
+  <div class="title">
+  <img class="logo" src="docs/images/caralarm_round.png" alt="Logo"> CarAlarm
+  <img class="logo" src="docs/images/caralarm_round.png" alt="Logo">
+  <div class="line"></div>
+  </div>
+  <div class="container">
+    <div class="card tabs">
+      <input id="tab-1" type="radio" class="tab tab-selector" checked="checked" name="tab" />
+      <label for="tab-1" class="tab tab-home" >Home</label>
+      <input id="tab-2" type="radio" class="tab tab-selector" name="tab" />
+      <label for="tab-2" class="tab tab-instructions">Guides</label>
+      <input id="tab-3" type="radio" class="tab tab-selector" name="tab" />
+      <label for="tab-3" class="tab tab-policy">Policy</label>
+      <input id="tab-4" type="radio" class="tab tab-selector" name="tab" />
+      <label for="tab-4" class="tab tab-faq">FAQ</label>
+      <div class="tabsShadow"></div>
+      <!-- <div class="glider"></div> --> 
+      <section class="content">
+        <div class="item" id="content-1">
+          <h2 class="tab-title tab-home">Car alarm application</h2>
+          <p class="paragraf">
+             Alarmni sustav "CarAlarm" služi za povećanje sigurnosti vašeg vozila.<br>
+             Prednost ovog sustava je što ne treba kupovati kastomizirane GPS uređaje koje treba ugraditi u vozilo. Dovoljno je u vozilo postaviti jedan android mobilni uređaj.<br>
+             Ukoliko se mobilni uređaj sa aktivnom aplikacijom postavi u neki objekt, npr.  vozilo, torbu i sl.  on će pratiti lokaciju vozila i vibracije samog objekta. Ukoliko aplikacija osjeti promjenu  lokacije ili jače vibracije alarmirat će vlasnika vozila.<br>
+             Ova aplikacija se sastoji od dvije android aplikacije. Jedan mobilni uređaj se postavlja u štićeno vozilo i na njega se instalira android aplikacija CarAlarmsensors. Drugi mobilni uređaj je onaj koji vlasnik vozila nosi sa sobom i na njemu se instalira android aplikacija CarAlarm.<br>
+			 U slučaju otuđenja vozila ili nedopuštenje trešnje vozila  aplikacija „CarAlarm“  zvučno i vizualno upozorava vlasnika. Također u slučaju krađe vozila, moguće je pratiti lokaciju istog.
+             Aplikacija je korisna i u slučaju da ne možete pronaći gdje ste parkirali vozilo. "CarAlarm" aplikacija će vam precizno pokazati zadnju GPS poziciju vozila.<br><br>
+             <img class="screenshot" src="docs/images/screenshot1.jpg" alt="Screen example"><br>
+			 Na slici je prikazana aplikacija "CarAlarm" u aktivnom stanju. Ona prati pomake i lokaciju vozila. Aplikacija ne treba biti aktivna na ekranu, može se prebaciti u pozadinu gdje je aktivna cijelo vrijeme, čak i nakon restarta mobilnog uređaja.
+		
+          </p>
+        </div>
+        <div class="item" id="content-2">
+          <h2 class="tab-title tab-instructions">
+              <a id="guideBackBtn"
+                 href="#"
+                 class="instruction-link"
+                 onclick="goBack(); return false;"
+                 style="display:none; margin-right:10px;">
+                 ←
+              </a>
+              Instruction Guides
+          </h2>
+
+		  <div id="instructions">
+            <p class="paragraf">
+               <a class="instruction-link title-hover" href="#" onclick="loadInstructions('docs/instructions/guide1.html'); return false;">Instalacija mobilnog telefona u vozilo</a><br>
+			   <a class="instruction-link title-hover" href="#" onclick="loadInstructions('docs/instructions/guide2.html'); return false;">Instalacija CarAlarmSensor aplikacije</a><br>
+			   <a class="instruction-link title-hover" href="#" onclick="loadInstructions('docs/instructions/guide3.html'); return false;">Instalacija CarAlarm aplikacije</a><br>
+			   <a class="instruction-link title-hover" href="#" onclick="loadInstructions('docs/instructions/guide4.html'); return false;">Uputa za korištenje alarmnog sustava</a><br>
+			</p>
+		  </div>	
+        </div>
+        <div class="item" id="content-3">
+          <h2 class="tab-title tab-policy">Policy</h2>
+          <p class="paragraf">
+            Ovaj sustav ne skuplja, niti šalje na udaljeni server identifikacijske zapise korisnika po kojima bi se moglo prepoznati o kojem se korisniku radi.<br>
+            Jedini podaci koje ove aplikacije šalju su:<br>
+              -	GUID – jedinstveni slučajni identifikator aplikacije iz kojeg se ne može ući u trag korisniku aplikacije ili mobilnom uređaju<br>
+              -	Trenutna lokacija objekta<br>
+              -	Zapis o vibraciji ako je prešla određeni limit<br>
+              -	Stanje baterije mobilnog uređaja na kojem je pokrenuta aplikacija<br>
+            Politika sigurnosti i zaštite privatnih podataka nalazi se na stranici:<br>
+			<strong><a class="url-link" href="https://cargpsalarm.com/policy">https://cargpsalarm.com/policy</a>
+		  </p>
+		  
+		  <div id="debug"
+     style="position:fixed;
+            bottom:5px;
+            left:5px;
+            background:black;
+            color:white;
+            padding:5px;
+            z-index:9999;
+            font-size:12px;">
+         </div>
+		  
+        </div>
+        <div class="item" id="content-4">
+          <h2 class="tab-title tab-faq">FAQ</h2> <br>
+          <p class="paragraf">
+		    <span class="my-headers">General questions</span><br>
+            <span class="FAQheader">Do I need to purchase a subscription to use "CarAlarm" ?</span><br>
+			Yes, only for "CarAlarmSensors" android application !<br><br>
+            <span class="FAQheader">Why should I buy a subscription?</span><br>
+              With a subscription you get access to a number of features that you would otherwise miss.<br><br>
+            <span class="FAQheader">Will my tracks disappear if I reinstall the app?</span><br>
+              With our subscription service, all tracks are saved on the web and when you log in to your account, the tracks will be downloaded to your phone. 
+			  If you do not have our subscription service, all tracks will disappear if you delete the app.<br><br>
+		  </p>
+		  <p class="footer">
+            <strong>© CarGpsAlarm 2024–2025 •</strong><a class="url-link" href="mailto:support@cargpsalarm.com">  Contact Us</a>
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</div>
+
+<script>
+window.addEventListener('load', function() {
+    document.getElementById('debug').innerHTML =
+        'viewport: ' + window.innerWidth + ' × ' + window.innerHeight +
+        '<br>screen: ' + screen.width + ' × ' + screen.height +
+        '<br>dpr: ' + window.devicePixelRatio;
+});
+</script>
+<script>
+let originalContent;
+
+async function loadInstructions(file) {
+
+    if (!originalContent) {
+        originalContent =
+            document.getElementById('instructions').innerHTML;
+    }
+
+    const response = await fetch(file);
+    const html = await response.text();
+
+    document.getElementById('instructions').innerHTML =
+        '<div class="paragraf">' +
+        html +
+        '</div>';
+
+    document.getElementById('guideBackBtn').style.display = 'inline';
+}
+
+function goBack() {
+    document.getElementById('instructions').innerHTML =
+        originalContent;
+
+    document.getElementById('guideBackBtn').style.display = 'none';
+}
+</script>
+    
+  </body>
+  
+</html>
