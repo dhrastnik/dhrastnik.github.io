@@ -47,7 +47,7 @@ body {
 .brand-title {
   margin: 0;
   line-height: 1;            /* Removes extra font whitespace so text centers accurately */
-  font-size: clamp(24px, 5vh, 48px); /* Scales smoothly with screen size */
+  font-size: clamp(24px, 4vh, 48px); /* Scales smoothly with screen size */
   font-weight: 400;
   color: #e8f3ff;
 }
