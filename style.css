@@ -36,7 +36,7 @@ body {
 
 .logo {
   position: absolute;
-  left: clamp(12px, 3vw, 24px);
+  left: clamp(10vw, 3vw, 24px);
   top: 50%;
   transform: translateY(-46%);
   height: clamp(32px, 12vw, 100px);
